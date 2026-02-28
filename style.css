@@ -1,0 +1,130 @@
+@font-face {
+    font-family: "Gputeks";
+    src:
+    url("/font/Gputeks-Regular.woff2") format("woff2"),
+    url("/font/Gputeks-Regular.woff") format("woff");
+}
+* {
+    font-family: "Gputeks";
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 15px;
+}
+h1 {
+    font-size: 12rem;
+}
+h2 {
+    font-size: 4rem;
+}
+p {
+    font-size: 2rem;
+}
+.march-nav {
+    width: 140px;
+    height: 920px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    background-color: rgb(245, 105, 233);
+    padding: 50px 30px;
+    display: flex;
+    overflow: hidden;
+    transition: 5s;
+    z-index: 10000;
+}
+.march-nav:hover {
+    width: 430px;
+}
+.left-nav {
+}
+.logo-nav {
+}
+.logo-text {
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+    margin: 0 auto;
+    margin-top: 170px;
+    color: rgb(251, 200, 200);
+    font-size: 2rem;
+}
+.right-nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.nav-items {
+}
+.nav-item {
+    color: white;
+    display: block;
+    text-decoration: none;
+    margin-bottom: 80px;
+    font-size: 2rem;
+    margin-left: 87px;
+}
+.header {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    background-color: rgb(238, 193, 193);
+}
+.march-header {
+}
+.march-header-title {
+    text-align: center;
+}
+.march-header-text {
+    margin: 150px 200px 200px 150px;
+}
+.march {
+    width: 100%;
+    height: 100vh;
+    background-color: thistle;
+    position: relative;
+    
+}
+.march-left {
+    width: 50%;
+    height: 100%;
+}
+.march-left-text {
+    padding: 100px;
+}
+.march-right {
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.flowers-img {
+    width: 45%;
+    height: 50%;
+    position: absolute;
+    bottom: 25%;
+    right: 30%;
+    animation: bounce 5s infinite;
+}
+.vase-img {
+    width: 45%;
+    height: 50%;
+    position: absolute;
+    bottom: 0;
+    right: 30%;
+    
+
+}
+@keyframes  bounce {
+    0% { 
+        transform: translateY(0);
+    }  
+    50% { 
+        transform: translateY(-100px); 
+    } 
+    100% { 
+        transform: translateY(0); 
+    }
+}
